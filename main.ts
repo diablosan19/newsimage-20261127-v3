@@ -10,7 +10,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 
-const SOURCE_FILE = "entry.png";
+const SOURCE_FILE = join(import.meta.dirname, "entry.png");
 const MAX_BYTES = 1048576; // 1 MiB, the competition limit
 
 const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
